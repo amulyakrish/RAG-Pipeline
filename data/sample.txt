@@ -1,0 +1,20 @@
+Apache Kafka is a distributed event streaming platform.
+It was originally developed at LinkedIn and open-sourced in 2011.
+Kafka is designed for high-throughput, fault-tolerant, publish-subscribe messaging.
+
+Kafka has four core APIs:
+- Producer API: allows applications to publish streams of records
+- Consumer API: allows applications to subscribe to topics
+- Streams API: allows transforming streams of records
+- Connector API: allows building reusable producers and consumers
+
+Kafka stores records in topics. Topics are split into partitions.
+Each partition is an ordered, immutable sequence of records.
+Records are retained for a configurable period regardless of consumption.
+
+Kafka is commonly used for:
+- Real-time data pipelines
+- Stream processing applications
+- Event sourcing
+- Log aggregation
+- Metrics collection

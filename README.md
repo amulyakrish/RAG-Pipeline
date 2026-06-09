@@ -14,3 +14,18 @@ Production Thinking
 used chromadb as vector store
 cosine similarity based retrieval for relevant vector similarity
 actual vectors are augmented to the prompt.
+
+When RAG Is Actually Used
+RAG is used when:
+Documents are too large for context window
+    → 10,000 PDFs in a knowledge base
+
+Data changes frequently
+    → live database, real-time news
+
+You need to search across many documents
+    → "find relevant info across 500 reports"
+
+Cost optimization
+    → sending 1M tokens every query is expensive
+    → RAG sends only 3 relevant chunks instead
